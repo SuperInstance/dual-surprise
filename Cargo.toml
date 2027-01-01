@@ -1,0 +1,18 @@
+[package]
+name = "dual-surprise"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.77"
+license = "MIT OR Apache-2.0"
+description = "Name whether surprise came from perception, prediction, or the mapping between two stores."
+readme = "README.md"
+repository = "https://github.com/SuperInstance/dual-surprise"
+
+[lib]
+name = "dual_surprise"
+path = "src/lib.rs"
+
+[dependencies]
+
+[lints.rust]
+unsafe_code = "forbid"
